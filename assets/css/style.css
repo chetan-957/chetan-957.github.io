@@ -415,6 +415,13 @@ section.block { padding: 76px 0; }
   font-size: 0.96rem;
   color: var(--muted);
 }
+.f1-banner { display: grid; grid-template-columns: 340px 1fr; margin-bottom: 24px; }
+.f1-banner .work-cover { height: auto; min-height: 230px; }
+.f1-banner .work-body { padding: 30px 34px; display: flex; flex-direction: column; justify-content: center; }
+@media (max-width: 760px) {
+  .f1-banner { grid-template-columns: 1fr; }
+  .f1-banner .work-cover { height: 170px; min-height: 0; }
+}
 
 .work-body { padding: 32px 34px 34px; }
 .work-top { display: flex; align-items: baseline; gap: 14px; margin-bottom: 6px; flex-wrap: wrap; }
